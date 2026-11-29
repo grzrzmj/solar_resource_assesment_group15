@@ -1,5 +1,6 @@
 forecast,RMSE day 1,RMSE day 2,RMSE day 3,RMSE day 4,RMSE 1-96 h,bias,MAE
-equal_weights,39.94,36.97,38.77,32.21,37.84,6.1,29.41
+final_blend,40.65,37.86,40.02,31.99,38.61,8.79,30.08
+equal_mean,46.04,46.77,50.12,38.7,46.22,18.59,34.54
 per_hour_weights,48.49,48.33,49.29,37.54,47.25,20.41,34.84
 per_hour_walk_forward,48.22,48.26,49.46,37.14,47.12,20.27,34.74
 ecmwf_aifs025_single,39.94,36.97,38.77,32.21,37.84,6.1,29.41
